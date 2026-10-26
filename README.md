@@ -7,15 +7,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1248-count-number-of-nice-subarrays) |
 ## String
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0030-substring-with-concatenation-of-all-words) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0030-substring-with-concatenation-of-all-words](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1248-count-number-of-nice-subarrays) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Array
