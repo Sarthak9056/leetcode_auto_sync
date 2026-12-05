@@ -59,4 +59,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0992-subarrays-with-k-different-integers) |
+## Stack
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0155-min-stack) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
