@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0022-generate-parentheses) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0071-simplify-path](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0071-simplify-path) |
+| [0227-basic-calculator-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0227-basic-calculator-ii) |
 ## Sliding Window
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0227-basic-calculator-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0227-basic-calculator-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1248-count-number-of-nice-subarrays) |
 ## Prefix Sum
 |  |
@@ -77,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0155-min-stack) |
+| [0227-basic-calculator-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0227-basic-calculator-ii) |
 | [0739-daily-temperatures](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0853-car-fleet) |
 ## Design
