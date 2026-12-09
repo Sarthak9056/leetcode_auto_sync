@@ -90,10 +90,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0853-car-fleet) |
+| [0901-online-stock-span](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0901-online-stock-span) |
 ## Design
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0155-min-stack) |
+| [0901-online-stock-span](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0901-online-stock-span) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -112,8 +114,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0853-car-fleet) |
+| [0901-online-stock-span](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0901-online-stock-span) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0084-largest-rectangle-in-histogram) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
