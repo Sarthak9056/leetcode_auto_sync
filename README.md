@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0030-substring-with-concatenation-of-all-words) |
+| [0496-next-greater-element-i](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0496-next-greater-element-i) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1248-count-number-of-nice-subarrays) |
 ## String
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0496-next-greater-element-i](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0853-car-fleet) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0992-subarrays-with-k-different-integers) |
@@ -83,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0155-min-stack](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0155-min-stack) |
 | [0227-basic-calculator-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0227-basic-calculator-ii) |
 | [0402-remove-k-digits](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0402-remove-k-digits) |
+| [0496-next-greater-element-i](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0853-car-fleet) |
 ## Design
@@ -103,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0084-largest-rectangle-in-histogram) |
 | [0402-remove-k-digits](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0402-remove-k-digits) |
+| [0496-next-greater-element-i](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0496-next-greater-element-i) |
 | [0739-daily-temperatures](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0853-car-fleet) |
 ## Range Minimum/Maximum Query
