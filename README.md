@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0503-next-greater-element-ii) |
+| [0704-binary-search](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0853-car-fleet) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0704-binary-search](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0704-binary-search) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
 |  |
