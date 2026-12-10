@@ -1,13 +1,12 @@
 class Solution:
     def isValid(self, s: str) -> bool:
-        v_par = {')':'(', ']':'[','}':'{'}
-        point = []
-        for char in s:
-            if char in "([{":
-                point.append(char)
+        pairs = {']':'[' , ')':'(' , '}':'{'}
+        res = []
+        for i in s:
+            if i in '([{':
+                res.append(i)
             else:
-                if not point or point[-1] != v_par[char]:
+                if not res or res[-1] != pairs[i]:
                     return False
-                point.pop()
-        return len(point) == 0
-
+                res.pop()
+        return not res
