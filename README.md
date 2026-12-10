@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0496-next-greater-element-i](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0853-car-fleet) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0992-subarrays-with-k-different-integers) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0503-next-greater-element-ii) |
+| [0735-asteroid-collision](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0853-car-fleet) |
 | [0901-online-stock-span](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0901-online-stock-span) |
@@ -129,4 +131,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0394-decode-string](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0394-decode-string) |
+## Simulation
+|  |
+| ------- |
+| [0735-asteroid-collision](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0735-asteroid-collision) |
 <!---LeetCode Topics End-->
