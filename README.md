@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0853-car-fleet](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0853-car-fleet) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1248-count-number-of-nice-subarrays) |
+| [1480-running-sum-of-1d-array](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1480-running-sum-of-1d-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Dynamic Programming
 |  |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1248-count-number-of-nice-subarrays) |
+| [1480-running-sum-of-1d-array](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1480-running-sum-of-1d-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Binary Search
 |  |
