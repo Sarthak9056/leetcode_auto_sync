@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0227-basic-calculator-ii) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1248-count-number-of-nice-subarrays) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0069-sqrtx) |
 | [0278-first-bad-version](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0704-binary-search) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -160,4 +162,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0075-sort-colors) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
