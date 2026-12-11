@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0035-search-insert-position) |
+| [0074-search-a-2d-matrix](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0084-largest-rectangle-in-histogram) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0069-sqrtx) |
+| [0074-search-a-2d-matrix](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0074-search-a-2d-matrix) |
 | [0278-first-bad-version](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0704-binary-search) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1838-frequency-of-the-most-frequent-element) |
@@ -166,4 +168,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0069-sqrtx) |
+## Matrix
+|  |
+| ------- |
+| [0074-search-a-2d-matrix](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0074-search-a-2d-matrix) |
 <!---LeetCode Topics End-->
