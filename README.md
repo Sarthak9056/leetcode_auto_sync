@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0853-car-fleet) |
+| [0875-koko-eating-bananas](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0875-koko-eating-bananas) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1248-count-number-of-nice-subarrays) |
 | [1480-running-sum-of-1d-array](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1480-running-sum-of-1d-array) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0074-search-a-2d-matrix) |
 | [0278-first-bad-version](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0875-koko-eating-bananas) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
 |  |
