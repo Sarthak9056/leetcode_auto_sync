@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0394-decode-string](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0402-remove-k-digits) |
 | [0981-time-based-key-value-store](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0981-time-based-key-value-store) |
+| [1844-replace-all-digits-with-characters](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1844-replace-all-digits-with-characters) |
 ## Sliding Window
 |  |
 | ------- |
