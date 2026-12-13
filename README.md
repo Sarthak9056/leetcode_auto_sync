@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0496-next-greater-element-i](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0496-next-greater-element-i) |
+| [0981-time-based-key-value-store](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0981-time-based-key-value-store) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0992-subarrays-with-k-different-integers) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1248-count-number-of-nice-subarrays) |
 ## String
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0227-basic-calculator-ii) |
 | [0394-decode-string](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0402-remove-k-digits) |
+| [0981-time-based-key-value-store](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0981-time-based-key-value-store) |
 ## Sliding Window
 |  |
 | ------- |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0278-first-bad-version](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0875-koko-eating-bananas) |
+| [0981-time-based-key-value-store](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0981-time-based-key-value-store) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
 |  |
@@ -119,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0155-min-stack) |
 | [0901-online-stock-span](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0901-online-stock-span) |
+| [0981-time-based-key-value-store](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0981-time-based-key-value-store) |
 ## Bracket Sequences
 |  |
 | ------- |
