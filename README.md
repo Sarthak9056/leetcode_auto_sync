@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0035-search-insert-position) |
 | [0074-search-a-2d-matrix](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0074-search-a-2d-matrix) |
@@ -75,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0069-sqrtx) |
@@ -182,4 +184,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0074-search-a-2d-matrix) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0004-median-of-two-sorted-arrays) |
 <!---LeetCode Topics End-->
