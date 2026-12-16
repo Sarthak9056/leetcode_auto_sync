@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0206-reverse-linked-list](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0206-reverse-linked-list) |
 | [0394-decode-string](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0394-decode-string) |
 ## Simulation
 |  |
@@ -208,4 +209,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
