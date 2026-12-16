@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0141-linked-list-cycle](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0142-linked-list-cycle-ii) |
 | [0496-next-greater-element-i](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0496-next-greater-element-i) |
 | [0981-time-based-key-value-store](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0981-time-based-key-value-store) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0992-subarrays-with-k-different-integers) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0075-sort-colors) |
 | [0141-linked-list-cycle](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0142-linked-list-cycle-ii) |
 ## Quicksort
 |  |
 | ------- |
@@ -215,9 +217,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0206-reverse-linked-list) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0141-linked-list-cycle) |
+| [0142-linked-list-cycle-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
