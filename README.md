@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0242-valid-anagram) |
 | [0496-next-greater-element-i](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0496-next-greater-element-i) |
 | [0981-time-based-key-value-store](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0981-time-based-key-value-store) |
 | [0992-subarrays-with-k-different-integers](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0992-subarrays-with-k-different-integers) |
@@ -26,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0071-simplify-path](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0071-simplify-path) |
 | [0227-basic-calculator-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0227-basic-calculator-ii) |
+| [0242-valid-anagram](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0242-valid-anagram) |
 | [0394-decode-string](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0394-decode-string) |
 | [0402-remove-k-digits](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0402-remove-k-digits) |
 | [0981-time-based-key-value-store](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0981-time-based-key-value-store) |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0242-valid-anagram) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0853-car-fleet](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0853-car-fleet) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/1838-frequency-of-the-most-frequent-element) |
