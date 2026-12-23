@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0217-contains-duplicate) |
+| [0287-find-the-duplicate-number](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0287-find-the-duplicate-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0410-split-array-largest-sum) |
 | [0496-next-greater-element-i](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0496-next-greater-element-i) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0162-find-peak-element) |
 | [0278-first-bad-version](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0278-first-bad-version) |
+| [0287-find-the-duplicate-number](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0287-find-the-duplicate-number) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0410-split-array-largest-sum) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0540-single-element-in-a-sorted-array) |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0143-reorder-list) |
+| [0287-find-the-duplicate-number](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0287-find-the-duplicate-number) |
 ## Quicksort
 |  |
 | ------- |
@@ -245,4 +248,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0142-linked-list-cycle-ii) |
+| [0287-find-the-duplicate-number](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0287-find-the-duplicate-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
