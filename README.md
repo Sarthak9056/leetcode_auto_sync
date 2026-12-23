@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0030-substring-with-concatenation-of-all-words) |
 | [0138-copy-list-with-random-pointer](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0138-copy-list-with-random-pointer) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0004-median-of-two-sorted-arrays) |
 | [0033-search-in-rotated-sorted-array](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Sarthak9056/leetcode_auto_sync/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
